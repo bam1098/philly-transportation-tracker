@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What did City Council say about parking-protected bike lanes on state-owned roads in 2024?",
+    "expected_matter_files": ["240768"],
+    "note": "Resolution calling on PA State Senate to pass HB 1283 (Susan's and Emily's Law)."
+  },
+  {
+    "question": "Has Council held hearings on traffic calming measures like speed cushions and bike lane delineators?",
+    "expected_matter_files": ["230602"],
+    "note": "2023 resolution calling for hearings on traffic calming implementation status."
+  },
+  {
+    "question": "Did Council pass anything recognizing Bicycle Awareness Month?",
+    "expected_matter_files": ["240513"],
+    "note": "2024 resolution celebrating May as Bicycle Awareness Month."
+  }
+]
